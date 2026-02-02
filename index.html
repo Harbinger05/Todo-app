@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO App</title>
+    <link rel="shortcut icon" href="favicon/to-do-list.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="dark-mode">
+    <div class="todo">
+        <div class="todo__bg">
+            <div class="todo__main-wrapper">
+                <header class="todo-header">
+                    <h1 class="todo-header__title">Todo</h1>
+                    <img class="todo-header__logo" src="images/icon-sun.svg" alt="theme-icon">
+                </header>
+                <main>
+                    <section class="todo-input">
+                        <button class="todo-input__add-btn "></button>
+                        <input type="text" id="todo-input__input" placeholder="Create a new todo...">
+                    </section>
+
+                    <section class="todo-list"></section>
+                </main>
+
+                <footer>
+                    <section class="todo-filters">
+                        <p class="todo-filters__item-left">6 Items Left</p>
+                        <div class="todo-filters__filter-btn">
+                            <button class="todo-filters__btn todo-filters__btn--active-state" data-type="all">All</button>
+                            <button class="todo-filters__btn" data-type="active">Active</button>
+                            <button class="todo-filters__btn" data-type="completed">completed</button>
+                        </div>
+                    </section>
+                </footer>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
